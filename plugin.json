@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "workspace.google",
+	"version": "0.3.0",
+	"title": "Google Workspace MCP",
+	"description": "Signs Pi in to Google's remote MCP servers with your own Google OAuth client, kept in Pi Secrets.",
+	"icon": "cloud",
+	"requires": ["pi.mcp", "pi.auth", "pi.secrets"]
+}

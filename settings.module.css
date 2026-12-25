@@ -1,0 +1,50 @@
+.summary {
+	padding-inline: var(--semantic-dimension-space-padding-small);
+	font: var(--semantic-typography-ui-primary);
+	font-weight: var(--semantic-font-weight-ui-selected);
+}
+
+.services {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-small);
+}
+
+.service {
+	min-inline-size: 0;
+	border: var(--semantic-dimension-border-width-small) solid var(--semantic-color-border-secondary);
+	border-radius: var(--semantic-dimension-radius-medium);
+}
+
+.service > ul {
+	border-block: 0;
+}
+
+.serviceAction > div > ul:first-child {
+	border-block-end: 0;
+}
+
+.statuses {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--semantic-dimension-space-gap-small);
+	margin-block-start: var(--semantic-dimension-space-padding-x-small);
+}
+
+.badge {
+	padding-inline: var(--semantic-dimension-space-padding-x-small);
+	padding-block: 1px;
+	border: var(--semantic-dimension-border-width-small) solid var(--semantic-color-border-secondary);
+	border-radius: var(--semantic-dimension-radius-small);
+}
+
+.badge[data-oauth="signedIn"] {
+	border-color: transparent;
+	background: var(--semantic-color-background-fill-secondary-positive);
+	color: var(--semantic-color-text-on-secondary-fill-positive);
+}
+
+.badge:is([data-oauth="needsSignIn"], [data-oauth="unavailable"]) {
+	border-color: transparent;
+	background: var(--semantic-color-background-fill-secondary-warning);
+	color: var(--semantic-color-text-on-secondary-fill-warning);
+}
